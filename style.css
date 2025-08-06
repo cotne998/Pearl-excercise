@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Montserrat", sans-serif;
+  background-color: #fff6f9;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30.5px 130px;
+}
+
+.title {
+  font-size: 32px;
+}
+
+li {
+  all: unset;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.nav-ul {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.login-button {
+  color: white;
+  background-color: #f68aa5;
+  padding: 10px 45px;
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+main {
+  position: relative;
+  padding: 225px 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.cream-image {
+  position: absolute;
+  right: 0;
+  width: 628px;
+}
+
+.content-title {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.content-title-min {
+  font-size: 36px;
+  font-weight: 500;
+  color: #635f5f;
+}
+
+.text-content {
+  color: #635f5f;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.text-div {
+  max-width: 435px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.lower-text-div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: start;
+}
+
+.explore-button {
+  background-color: #f68aa5;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 13.5px 36px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.products-section {
+  display: flex;
+  gap: 50px;
+}
+
+.product-box {
+  border-radius: 25px;
+  background-color: white;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 33px;
+  max-width: 220px;
+}
+
+.product-title {
+  color: #333333;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.price {
+  color: #000000;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.discount-price {
+  color: #777777;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.info-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
